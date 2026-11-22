@@ -3,9 +3,9 @@ My goal is to turn promising medical imaging research into software clinicians c
 
 Previously, as a Data Scientist in [HUK-COBURG’s Data Analytics program](https://www.huk.de/da), I trained fraud detection models for long-term care claims and built SQL pipelines for large claims datasets. Furthermore, I implemented and evaluated vision-language models to read medical and insurance documents and extract structured information in a local, privacy-aware setup.
 
-During my PhD, I worked with our industry partner, [jung diagnostics](https://jung-diagnostics.com/index.html), and developed diffusion models to detect anomalies in brain MRI without training on annotated lesions. I work primarily with Python and PyTorch and care about reproducible experiments and rigorous model evaluation.
+During my PhD at [MTEC (TUHH)](https://mtec.et8.tuhh.de), I worked with an industry partner, [jung diagnostics](https://jung-diagnostics.com/index.html), and developed diffusion models to detect anomalies in brain MRI without training on annotated lesions. Furthermore, I developed solutions for computer vision problems such as object detection, segmentation, classification or regression in medical imaging modalities. 
 
-I'm also interested in language and vision-language models, evaluating retrieval systems, and building agents for recurring tasks in my own workflows. Depending on the task, I use local models or cloud APIs.
+I'm also interested in language and vision-language models, retrieval systems, and building agents for recurring tasks in my own workflows, relying on local models or cloud APIs.
 
 [LinkedIn](https://www.linkedin.com/in/finntobe) · [Google Scholar](https://scholar.google.com/citations?user=cTxtesYAAAAJ&hl=en) · [PhD thesis](https://doi.org/10.15480/882.16421)
 
