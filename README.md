@@ -1,5 +1,5 @@
 # Hi, I'm Finn
-My goal is to turn promising medical imaging research into software clinicians can use in everyday practice. As Head of AI at [FUSE-AI](https://fuse-ai.de/ueber-uns), I lead the technical development of AI software for radiology. I consider clinical evidence and regulatory requirements throughout development, from designing the first experiments to deploying software in clinical settings.
+My goal is to turn AI research into reliable, practical software, building on my background in medical imaging and deep learning. As Head of AI at [FUSE-AI](https://fuse-ai.de/ueber-uns), I lead the technical development of AI software for radiology. I consider clinical evidence and regulatory requirements throughout development, from designing the first experiments to deploying software in clinical settings.
 
 Previously, as a Data Scientist in [HUK-COBURG’s Data Analytics program](https://www.huk.de/da), I trained fraud detection models for long-term care claims and built SQL pipelines for large claims datasets. Furthermore, I implemented and evaluated vision-language models to read medical and insurance documents and extract structured information in a local, privacy-aware setup.
 
@@ -13,6 +13,23 @@ I'm also interested in language and vision-language models, retrieval systems, a
 
 - **[ChatCV](https://github.com/FinnBehrendt/ChatCV):** A résumé assistant for Q&A and job-fit analysis using retrieval-augmented generation (RAG). I use it to experiment with retrieval, evaluation, and running the same application with local or hosted models.
 - **[MONAI](https://github.com/Project-MONAI/MONAI):** I added optional conditioning inputs to the patch, slice, and sliding-window inferers. The change shipped in [MONAI 1.5.1](https://github.com/Project-MONAI/MONAI/releases/tag/1.5.1). [Pull request](https://github.com/Project-MONAI/MONAI/pull/8400)
+
+### Local LLM Lab
+
+I run a small (but growing) local AI infrastructure to experiment with LLM inference, agentic workflows, and model evaluation across different hardware and serving backends.
+
+| Hardware | Inference stack |
+| --- | --- |
+| MacBook M2 · 32 GB unified memory | MLX, llama.cpp, Ollama, vLLM-Metal |
+| Local server · NVIDIA RTX 3090 Ti · 24 GB VRAM | CUDA, Basalt, llama.cpp, Ollama, vLLM |
+
+I'm particularly interested in:
+- Inference performance across NVIDIA GPUs and Apple Silicon
+- Quantization, KV caching, and concurrent/batched inference
+- Integrating locally hosted models into agentic and RAG systems
+- Evaluating local models against commercial frontier models
+
+I'm currently working on reproducible benchmarks comparing inference performance and model behavior across local and hosted setups.
 
 ## Selected publications
 
